@@ -1,18 +1,18 @@
 <div align="center">
-  <a href="https://github.com/Uiarshi">
+  <a href="https://uiarshi.github.io/arshi/">
     <img src="https://raw.githubusercontent.com/Uiarshi/arshiartwork/main/assets/banner.svg?v=4" alt="Arshi — @Uiarshi · Web Developer" width="100%" />
   </a>
   <br /><br />
   <img src="https://raw.githubusercontent.com/Uiarshi/arshiartwork/main/assets/typing.svg?v=4" alt="web developer — building Safhe (safh.ir) · React · TypeScript · Vite · Node.js · SQLite · Dashto · Salam & Sialk" width="540" />
   <br />
-  <sub>✨ <b>magic mode</b> — always on · حالت جادویی روشن است</sub>
+  <sub>✨ <b>magic mode</b> — always on · <a href="https://uiarshi.github.io/arshi/">uiarshi.github.io/arshi</a></sub>
 </div>
 
-## سلام، من آرشی‌ام 👋
+## Hi, I'm Arshi 👋
 
-توسعه‌دهندهٔ وبم؛ بیشتر وقتم را صرف ساختن **صفحه** ([safh.ir](https://www.safh.ir)) می‌کنم — پلتفرمی برای منوی دیجیتال، سفارش از سر میز و پرداخت در کافه‌ها و رستوران‌ها. کار روزهایم با **React**، **TypeScript** و **Vite** است؛ از رابط کاربری و انیمیشن تا API و استقرار. کنارش روی **دشتو** ([dashto.ir](https://dashto.ir))، بازی دنیای باز فارسی، هم کار می‌کنم و به زبان‌های برنامه‌نویسی فارسی مثل **سلام** و **سیلک** علاقه دارم.
+I'm a web developer. Most of my time goes into building **Safhe** ([safh.ir](https://www.safh.ir)) — a platform for digital menus, table ordering and payments in cafés and restaurants. My daily tools are **React**, **TypeScript** and **Vite**: from interfaces and motion to APIs and deployment. Alongside that I work on **Dashto** ([dashto.ir](https://dashto.ir)), a Persian open-world game, and I have a soft spot for Persian-first programming languages like **Salam** and **Sialk**.
 
-> بخش زیادی از کدم در ریپوهای خصوصی تیم است؛ نتیجه‌اش را می‌شود همین‌جا دید: [safh.ir](https://www.safh.ir) · [dashto.ir](https://dashto.ir)
+> Most of my code lives in the team's private repositories — the results are public: [safh.ir](https://www.safh.ir) · [dashto.ir](https://dashto.ir) · [uiarshi.github.io/arshi](https://uiarshi.github.io/arshi/)
 
 <p align="center">
   <sub><b>Web developer</b> — building <a href="https://www.safh.ir">Safhe</a> &amp; <a href="https://dashto.ir">Dashto</a> · React · TypeScript · Node.js · Salam</sub>
@@ -20,7 +20,7 @@
 
 ---
 
-## در حال ساختن · What I'm building
+## What I'm building
 
 <div align="center">
   <a href="https://www.safh.ir"><img src="https://raw.githubusercontent.com/Uiarshi/arshiartwork/main/assets/card-safhe.svg?v=4" alt="Safhe — safh.ir: digital menus, QR ordering and payments for cafés and restaurants" width="100%" /></a>
@@ -34,7 +34,7 @@
 
 ---
 
-## ابزارها · Stack
+## Stack
 
 <p align="center">
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-1b1b1a?style=for-the-badge&labelColor=050505&logo=typescript&logoColor=f1eee7" />
@@ -58,14 +58,15 @@
 
 ---
 
-## ارتباط · Say hello
+## Say hello
 
 <p align="center">
   <a href="https://www.instagram.com/uiarshi"><img alt="Instagram — @uiarshi" src="https://img.shields.io/badge/Instagram-@uiarshi-1b1b1a?style=for-the-badge&labelColor=050505&logo=instagram&logoColor=f1eee7" /></a>
   <a href="https://github.com/Uiarshi?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/Uiarshi?style=for-the-badge&label=Followers&labelColor=050505&color=1b1b1a&logo=github&logoColor=f1eee7" /></a>
+  <a href="https://uiarshi.github.io/arshi/"><img alt="Website — uiarshi.github.io/arshi" src="https://img.shields.io/badge/Website-uiarshi.github.io%2Farshi-1b1b1a?style=for-the-badge&labelColor=050505" /></a>
 </p>
 
-<p align="center"><sub>برای همکاری، پیشنهاد پروژه یا هر سؤال کوتاهی، دایرکت اینستاگرام سریع‌ترین راه است.</sub></p>
+<p align="center"><sub>For collaboration, project ideas or a quick question, an Instagram DM is the fastest way to reach me.</sub></p>
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/Uiarshi/arshiartwork/main/assets/footer.svg?v=4" alt="Arshi · @Uiarshi" width="100%" />
