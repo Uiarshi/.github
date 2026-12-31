@@ -22,7 +22,15 @@ I'm a web developer. Most of my time goes into building **Safhe** ([safh.ir](htt
 Every public repo, in its place — originals first, then forks:
 
 | Repository | What it is | Stack |
-|
+| --- | --- | --- |
+| [arshi](https://github.com/Uiarshi/arshi) | Personal site — black, minimal, animated | HTML · CSS · JS |
+| [arshiartwork](https://github.com/Uiarshi/arshiartwork) | Animated SVG assets for this profile | Python |
+| [dl_site_front](https://github.com/Uiarshi/dl_site_front) | FixDL — static download-portal front end | HTML · Tailwind CSS |
+| [Salam](https://github.com/SalamLang/Salam) | General-purpose & systems programming language with a DSL | — |
+| [Sialk](https://github.com/SialkLang/Sialk) | Programming language for Persian & Arabic speakers | C |
+| [Tel-Task-Bot](https://github.com/Uiarshi/Tel-Task-Bot) | Telegram task bot used in Dastto (fork) | Python |
+
+[→ All repositories on GitHub](https://github.com/Uiarshi?tab=repositories)
 
 ---
 
