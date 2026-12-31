@@ -1,7 +1,11 @@
 <div align="center">
   <a href="https://github.com/Uiarshi">
-    <img src="https://raw.githubusercontent.com/Uiarshi/arshiartwork/main/assets/banner.svg" alt="Arshi — @Uiarshi · Web Developer" width="100%" />
+    <img src="https://raw.githubusercontent.com/Uiarshi/arshiartwork/main/assets/banner.svg?v=4" alt="Arshi — @Uiarshi · Web Developer" width="100%" />
   </a>
+  <br /><br />
+  <img src="https://raw.githubusercontent.com/Uiarshi/arshiartwork/main/assets/typing.svg?v=4" alt="web developer — building Safhe (safh.ir) · React · TypeScript · Vite · Node.js · SQLite · Dashto · Salam & Sialk" width="540" />
+  <br />
+  <sub>✨ <b>magic mode</b> — always on · حالت جادویی روشن است</sub>
 </div>
 
 ## سلام، من آرشی‌ام 👋
@@ -19,13 +23,13 @@
 ## در حال ساختن · What I'm building
 
 <div align="center">
-  <a href="https://www.safh.ir"><img src="https://raw.githubusercontent.com/Uiarshi/arshiartwork/main/assets/card-safhe.svg" alt="Safhe — safh.ir: digital menus, QR ordering and payments for cafés and restaurants" width="100%" /></a>
+  <a href="https://www.safh.ir"><img src="https://raw.githubusercontent.com/Uiarshi/arshiartwork/main/assets/card-safhe.svg?v=4" alt="Safhe — safh.ir: digital menus, QR ordering and payments for cafés and restaurants" width="100%" /></a>
   <br /><br />
-  <a href="https://dashto.ir"><img src="https://raw.githubusercontent.com/Uiarshi/arshiartwork/main/assets/card-dashto.svg" alt="Dashto — dashto.ir: a Persian open-world survival game with a C++17 core, WebAssembly and Unreal" width="100%" /></a>
+  <a href="https://dashto.ir"><img src="https://raw.githubusercontent.com/Uiarshi/arshiartwork/main/assets/card-dashto.svg?v=4" alt="Dashto — dashto.ir: a Persian open-world survival game with a C++17 core, WebAssembly and Unreal" width="100%" /></a>
   <br /><br />
-  <a href="https://en.salamlang.ir"><img src="https://raw.githubusercontent.com/Uiarshi/arshiartwork/main/assets/card-salam.svg" alt="Salam — a general-purpose and systems programming language with a built-in DSL" width="100%" /></a>
+  <a href="https://en.salamlang.ir"><img src="https://raw.githubusercontent.com/Uiarshi/arshiartwork/main/assets/card-salam.svg?v=4" alt="Salam — a general-purpose and systems programming language with a built-in DSL" width="100%" /></a>
   <br /><br />
-  <a href="https://github.com/SialkLang/Sialk"><img src="https://raw.githubusercontent.com/Uiarshi/arshiartwork/main/assets/card-sialk.svg" alt="Sialk — a programming language made for Persian and Arabic speakers" width="100%" /></a>
+  <a href="https://github.com/SialkLang/Sialk"><img src="https://raw.githubusercontent.com/Uiarshi/arshiartwork/main/assets/card-sialk.svg?v=4" alt="Sialk — a programming language made for Persian and Arabic speakers" width="100%" /></a>
 </div>
 
 ---
@@ -64,5 +68,5 @@
 <p align="center"><sub>برای همکاری، پیشنهاد پروژه یا هر سؤال کوتاهی، دایرکت اینستاگرام سریع‌ترین راه است.</sub></p>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Uiarshi/arshiartwork/main/assets/footer.svg" alt="Arshi · @Uiarshi" width="100%" />
+  <img src="https://raw.githubusercontent.com/Uiarshi/arshiartwork/main/assets/footer.svg?v=4" alt="Arshi · @Uiarshi" width="100%" />
 </div>
